@@ -19,12 +19,12 @@
 ## `whoami`
 
 - 🛡️ Cybersecurity researcher & **CS'27 @ FAST-NUCES** — **President** of its Cybersecurity Society
-- 🔬 Building **Aegis** — an adversarial drone-swarm simulation with a reinforcement-learning defender (final-year research)
+- 🔬 Building **IntelliSwarm** — an adversarial drone-swarm simulation with a reinforcement-learning defender (final-year research)
 - ⚙️ Offensive research turned into tooling: a coverage-guided **fuzzer** in C, and a Windows **privilege-escalation auditor** with CVSS v3.1 & SARIF
 - 🎯 Working toward the **Hack The Box CPTS**
 - 👥 Lead a **100+ member** society and ran its first student-run **CTF**
 
-<sub>🔒 Detailed case studies for my private security work — <b>Aegis · Ascend · NightShade</b> — live on my portfolio (deploying soon).</sub>
+<sub>🔒 Detailed case studies for my private security work — <b>IntelliSwarm · Ascend · NightShade</b> — live on my portfolio (deploying soon).</sub>
 
 ---
 
